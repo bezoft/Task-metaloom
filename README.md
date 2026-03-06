@@ -43,7 +43,7 @@ Note: The **content and images are placeholders**, while the **layout structure 
 ### 1. Clone the repository
 
 ```bash
-git clone git remote add origin https://github.com/bz2006/Task-metaloom.git
+git clone https://github.com/bz2006/Task-metaloom.git
 ```
 
 ### 2. Navigate to the project folder
