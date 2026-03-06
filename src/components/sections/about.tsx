@@ -23,7 +23,12 @@ function About() {
   )
 }
 
-function Stat({ number, label }) {
+type StatProps = {
+  number: string;
+  label: string;
+};
+
+function Stat({ number, label }: StatProps) {
   return (
     <div className="flex flex-col">
       <span className="text-4xl md:text-5xl font-bold text-gray-900">
